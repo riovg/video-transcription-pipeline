@@ -1,0 +1,13 @@
+pandas
+python-dotenv
+rich
+openpyxl
+
+--index-url https://download.pytorch.org/whl/cu118
+torch
+torchvision
+torchaudio
+
+transformers==4.28.1
+huggingface-hub==0.14.1
+git+https://github.com/m-bain/whisperX.git

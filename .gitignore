@@ -1,0 +1,18 @@
+# Environments 
+.venv/
+venv/
+env/
+
+# Data Folders 
+videos/
+clips_output/
+transcripts/
+
+# Large Files
+*.mp4
+*.wav
+*.json
+
+# System
+__pycache__/
+.env
